@@ -4,10 +4,60 @@
         <description><![CDATA[Latest news from Samakal]]></description>
         <link>https://samakal.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 19:56:33 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 23:14:46 GMT</lastBuildDate>
         <atom:link href="https://samakal.com/latest/news" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 20 Dec 2026 19:56:33 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 23:14:46 GMT</pubDate>
         <language><![CDATA[bn]]></language>
+        <item>
+            <title><![CDATA[ইএনটি হাসপাতালে এমটিবি ফাউন্ডেশনের আধুনিক অপারেশন থিয়েটার উদ্বোধন]]></title>
+            <link>https://samakal.com/bangladesh/article/389376/%E0%A6%87%E0%A6%8F%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%9F%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AB%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8-%E0%A6%A5%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%8B%E0%A6%A7%E0%A6%A8</link>
+            <guid isPermaLink="true">https://samakal.com/bangladesh/article/389376/%E0%A6%87%E0%A6%8F%E0%A6%A8%E0%A6%9F%E0%A6%BF-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%8F%E0%A6%AE%E0%A6%9F%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AB%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%85%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8-%E0%A6%A5%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%8B%E0%A6%A7%E0%A6%A8</guid>
+            <dc:creator><![CDATA[বাংলাদেশ]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 05:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[গাজায় তীব্র শীতে হাইপোথার্মিয়ায় আরও এক শিশুর মৃত্যু]]></title>
+            <description><![CDATA[গাজায় তীব্র শীতে হাইপোথার্মিয়ায় আক্রান্ত হয়ে রোববার আরও এক শিশুর মৃত্যু হয়েছে। গাজার স্বাস্থ্য মন্ত্রণালয় এ তথ্য জানিয়েছে। যুদ্ধ শুরুর পর চতুর্থ শীতের শুরু থেকে গত মাসে একই কারণে এ নিয়ে চার শিশুর মৃত্যু হলো।]]></description>
+            <link>https://samakal.com/international/article/389375/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A7%9F-%E0%A6%A4%E0%A7%80%E0%A6%AC%E0%A7%8D%E0%A6%B0-%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%AA%E0%A7%8B%E0%A6%A5%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95-%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81</link>
+            <guid isPermaLink="true">https://samakal.com/international/article/389375/%E0%A6%97%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A7%9F-%E0%A6%A4%E0%A7%80%E0%A6%AC%E0%A7%8D%E0%A6%B0-%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%AA%E0%A7%8B%E0%A6%A5%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95-%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81%E0%A6%B0-%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A7%81</guid>
+            <dc:creator><![CDATA[বিশ্ব]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 03:57:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[সরকারি কর্মঘণ্টায় বাইরে রোগী দেখতে পারবেন না যশোরের চিকিৎসকরা]]></title>
+            <description><![CDATA[সরকারি দায়িত্ব পালনকালে বেসরকারি হাসপাতাল, ক্লিনিক কিংবা ব্যক্তিগত চেম্বারে রোগী দেখা থেকে বিরত থাকতে যশোরের সরকারি চিকিৎসকদের নির্দেশ দেওয়া হয়েছে। এ বিষয়ে রোববার পৃথক দুটি বিজ্ঞপ্তি ও নির্দেশনা জারি করেছে যশোর মেডিকেল কলেজ এবং ২৫০ শয্যাবিশিষ্ট জেনারেল হাসপাতাল কর্তৃপক্ষ।]]></description>
+            <link>https://samakal.com/whole-country/article/389374/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B0%E0%A7%87-%E0%A6%B0%E0%A7%8B%E0%A6%97%E0%A7%80-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%A8-%E0%A6%A8%E0%A6%BE-%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%95%E0%A6%B0%E0%A6%BE</link>
+            <guid isPermaLink="true">https://samakal.com/whole-country/article/389374/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%B0%E0%A7%87-%E0%A6%B0%E0%A7%8B%E0%A6%97%E0%A7%80-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%A8-%E0%A6%A8%E0%A6%BE-%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%95%E0%A6%B0%E0%A6%BE</guid>
+            <dc:creator><![CDATA[সারাদেশ]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 03:07:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[বগুড়ায় জেমসসহ একদল তারকার গানে মাতল বিজয় কনসার্ট]]></title>
+            <description><![CDATA[নগর বাউল জেমসের গানে উল্লাসে ফেটে পড়েন দর্শক-শ্রোতা ও ভক্তরা। গানে গানে নিজেকে উজাড় করে দিয়ে ভক্তদের মাতিয়ে তোলেন এ রকস্টার। তার পরিবেশনায় নেচে-গেয়ে উচ্ছ্বাস প্রকাশ করেন হাজারো মানুষ।
+ সা]]></description>
+            <link>https://samakal.com/whole-country/article/389373/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%9C%E0%A7%87%E0%A6%AE%E0%A6%B8%E0%A6%B8%E0%A6%B9-%E0%A6%8F%E0%A6%95%E0%A6%A6%E0%A6%B2-%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%9F-%E0%A6%95%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F</link>
+            <guid isPermaLink="true">https://samakal.com/whole-country/article/389373/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%9C%E0%A7%87%E0%A6%AE%E0%A6%B8%E0%A6%B8%E0%A6%B9-%E0%A6%8F%E0%A6%95%E0%A6%A6%E0%A6%B2-%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AE%E0%A6%BE%E0%A6%A4%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%9F-%E0%A6%95%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F</guid>
+            <dc:creator><![CDATA[সারাদেশ]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 02:36:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[বিসিবির ‘ডি-৩ ট্রফি’র এক্সক্লুসিভ ব্যাংকিং পার্টনার আল-আরাফাহ্ ইসলামী ব্যাংক]]></title>
+            <description><![CDATA[বাংলাদেশ ক্রিকেট বোর্ডের (বিসিবি) আয়োজিত ঘরোয়া ক্রিকেট টুর্নামেন্ট ‘ডোমেস্টিক থ্রি (ডি-৩) ট্রফি’-এর এক্সক্লুসিভ ব্যাংকিং পার্টনার হয়েছে আল-আরাফাহ্ ইসলামী ব্যাংক পিএলসি। রোববার ব্যাংকের প্রধান কার্যালয়ে এ সংক্রান্ত চুক্তি স্বাক্ষরিত হয়।]]></description>
+            <link>https://samakal.com/sports/article/389372/%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E2%80%98%E0%A6%A1%E0%A6%BF-%E0%A7%A9-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%BF%E2%80%99%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A7%81%E0%A6%B8%E0%A6%BF%E0%A6%AD-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B2-%E0%A6%86%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BE%E0%A6%B9%E0%A7%8D-%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95</link>
+            <guid isPermaLink="true">https://samakal.com/sports/article/389372/%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E2%80%98%E0%A6%A1%E0%A6%BF-%E0%A7%A9-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%BF%E2%80%99%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A7%81%E0%A6%B8%E0%A6%BF%E0%A6%AD-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B2-%E0%A6%86%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BE%E0%A6%B9%E0%A7%8D-%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95</guid>
+            <dc:creator><![CDATA[খেলা]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 02:21:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[শিক্ষাপ্রতিষ্ঠানে শীতকালীন ছুটি শুরু]]></title>
+            <description><![CDATA[শীতকালীন অবকাশ ও বড়দিন উপলক্ষে দেশের শিক্ষাপ্রতিষ্ঠানগুলোতে শুরু হয়েছে দীর্ঘ ছুটি। অবশ্য শিক্ষার স্তর ও প্রতিষ্ঠানের ধরন ভেদে ছুটির মেয়াদে রয়েছে ভিন্নতা। সবচেয়ে বেশি ১৮ দিনের ছুটি পাচ্ছেন কলেজের শিক্ষক-শিক্ষার্থীরা। এ ছাড়া মাদ্রাসায় ১৬ দিন এবং প্রাথমিক, মাধ্যমিক ও কারিগরি শিক্ষাপ্রতিষ্ঠানে টানা ১২ দিনের ছুটি থাকছে। গতকাল রোববার থেকে প্রাথমিক, মাধ্যমিক ও কারিগরি শিক্ষাপ্রতিষ্ঠানে শীতকালীন অবকাশ শুরু হয়েছে। যদিও এর আগে শুক্র ও শনিবার সাপ্তাহিক ছুটি থাকায় কার্যত ১৮ ডিসেম্বর থেকে বন্ধ রয়েছে এসব শিক্ষাপ্রতিষ্ঠান। অন্যদিকে কলেজ ও মাদ্রাসায় শীতকালীন ছুটি শুরু হয়েছে আরও আগে।
+
+সা]]></description>
+            <link>https://samakal.com/bangladesh/article/389371/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A8-%E0%A6%9B%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81</link>
+            <guid isPermaLink="true">https://samakal.com/bangladesh/article/389371/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80%E0%A6%A8-%E0%A6%9B%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81</guid>
+            <dc:creator><![CDATA[বাংলাদেশ]]></dc:creator>
+            <pubDate>Mon, 21 Dec 2026 01:59:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[বৈরুতে হিজবুল্লাহর ‘বিশাল’ সমাবেশ, ফেরার পথে গুলিতে নিহত ১]]></title>
             <description><![CDATA[লেবাননের সরকারি বাহিনীর সঙ্গে চলমান উত্তেজনার মধ্যেই রাজধানী বৈরুতের কেন্দ্রস্থলে ‘বিশাল’ বিক্ষোভ সমাবেশ করেছেন শিয়া সশস্ত্র গোষ্ঠী হিজবুল্লাহর সমর্থকরা। সরকারের সদর দপ্তরের কাছে আয়োজিত এ সমাবেশে গোষ্ঠীটির হলুদ পতাকা ও ইসরায়েলের বিরুদ্ধে যুদ্ধে নিহত যোদ্ধাদের ছবি প্রদর্শন করেন বিক্ষোভকারীরা। সমাবেশ শেষে জনতা ফিরে যাওয়ার সময় গুলিবর্ষণের ঘটনায় অন্তত একজন নিহত হয়েছেন।]]></description>
@@ -3954,54 +4004,6 @@
             <guid isPermaLink="true">https://samakal.com/whole-country/article/387187/%E0%A6%98%E0%A6%A8-%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%B6%E0%A6%B0%E0%A7%80%E0%A7%9F%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%A8%E0%A7%8C%E0%A6%AA%E0%A6%A5%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%BF-%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7</guid>
             <dc:creator><![CDATA[সারাদেশ]]></dc:creator>
             <pubDate>Tue, 08 Dec 2026 09:40:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[ভৈরবের কিছু জায়গায় গ্যাস থাকবে না ১৬ ঘণ্টা]]></title>
-            <description><![CDATA[ভৈরবের ছয়টি এলাকায় বুধবার সকাল থেকে টানা ১৬ ঘণ্টা গ্যাস সরবরাহ বন্ধ থাকবে। ভৈরব বাজার ডিআরএসের বিতরণ লাইনে নতুন ভাল্ব স্থাপন ও পুরোনো ভাল্ব মেরামতের জন্য সকাল ৭টা থেকে রাত ১১টা পর্যন্ত গ্যাস সরবরাহ বন্ধ রাখবে তিতাস গ্যাস কর্তৃপক্ষ।]]></description>
-            <link>https://samakal.com/bangladesh/article/387186/%E0%A6%AD%E0%A7%88%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81-%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A7%A7%E0%A7%AC-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%C2%A0</link>
-            <guid isPermaLink="true">https://samakal.com/bangladesh/article/387186/%E0%A6%AD%E0%A7%88%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81-%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A7%A7%E0%A7%AC-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%C2%A0</guid>
-            <dc:creator><![CDATA[বাংলাদেশ]]></dc:creator>
-            <pubDate>Tue, 08 Dec 2026 09:35:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[যদি-কিন্তুতে ঝুলে আছে নেতানিয়াহুর ক্ষমতা]]></title>
-            <description><![CDATA[ইসরায়েলের দীর্ঘদিনের প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহু যুগের অবসানের সম্ভাবনা তৈরি করেছেন গাদি আইজেনকোট। গত রোববার রাতে বিরোধী জোটের এই নেতা নতুন সরকার গঠনে উদ্যোগের ঘোষণা দিয়েছেন। তাঁর ক্ষমতায় বসার পথ এখন আস্থা ভোটের ওপর ঝুলে আছে।]]></description>
-            <link>https://samakal.com/international/article/387180/%E0%A6%AF%E0%A6%A6%E0%A6%BF-%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%9D%E0%A7%81%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%9B%E0%A7%87-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B9%E0%A7%81%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE</link>
-            <guid isPermaLink="true">https://samakal.com/international/article/387180/%E0%A6%AF%E0%A6%A6%E0%A6%BF-%E0%A6%95%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A7%87-%E0%A6%9D%E0%A7%81%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%9B%E0%A7%87-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B9%E0%A7%81%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE</guid>
-            <dc:creator><![CDATA[বিশ্ব]]></dc:creator>
-            <pubDate>Tue, 08 Dec 2026 09:09:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[মাঠে আইনশৃঙ্খলা বাহিনীর ১১ লাখ সদস্য থাকবে]]></title>
-            <description><![CDATA[আগামী ইউনিয়ন পরিষদ (ইউপি) নির্বাচনে ভোটারদের নিরাপত্তা ও সহিংসতা নিয়ন্ত্রণে ১১ লাখের বেশি আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সদস্য মোতায়েনের পরিকল্পনা করেছে নির্বাচন কমিশন (ইসি)। তারা দায়িত্ব পালন করবেন সারাদেশের ৪৬ হাজারের বেশি ভোটকেন্দ্রে। তবে সেনা মোতায়েনের সিদ্ধান্ত নেবে স্বরাষ্ট্র মন্ত্রণালয়।]]></description>
-            <link>https://samakal.com/bangladesh/article/387179/%E0%A6%AE%E0%A6%BE%E0%A6%A0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%A7%E0%A7%A7-%E0%A6%B2%E0%A6%BE%E0%A6%96-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%AC%E0%A7%87</link>
-            <guid isPermaLink="true">https://samakal.com/bangladesh/article/387179/%E0%A6%AE%E0%A6%BE%E0%A6%A0%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A7%A7%E0%A7%A7-%E0%A6%B2%E0%A6%BE%E0%A6%96-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%AC%E0%A7%87</guid>
-            <dc:creator><![CDATA[বাংলাদেশ]]></dc:creator>
-            <pubDate>Tue, 08 Dec 2026 09:06:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[দেবীগঞ্জে জাগপার রাশেদ প্রধানের ওপর হামলা]]></title>
-            <description><![CDATA[পঞ্চগড়ের দেবীগঞ্জে জাতীয় গণতান্ত্রিক পার্টির (জাগপা) মুখপাত্র রাশেদ প্রধানের ওপর হামলা ও হেনস্তার অভিযোগ উঠেছে বিএনপির অঙ্গ ও সহযোগী সংগঠনের নেতাকর্মীদের বিরুদ্ধে। গতকাল সোমবার বিকেলে দেবীগঞ্জ পৌরসভার বিজয় চত্বরের কাছে হামলা হয় বলে অভিযোগ ওঠে। তবে এই অভিযোগ অস্বীকার করেছেন ছাত্রদলের অভিযুক্ত নেতা।]]></description>
-            <link>https://samakal.com/whole-country/article/387178/%E0%A6%A6%E0%A7%87%E0%A6%AC%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%97%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%B6%E0%A7%87%E0%A6%A6-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE</link>
-            <guid isPermaLink="true">https://samakal.com/whole-country/article/387178/%E0%A6%A6%E0%A7%87%E0%A6%AC%E0%A7%80%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%97%E0%A6%AA%E0%A6%BE%E0%A6%B0-%E0%A6%B0%E0%A6%BE%E0%A6%B6%E0%A7%87%E0%A6%A6-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%93%E0%A6%AA%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE</guid>
-            <dc:creator><![CDATA[সারাদেশ]]></dc:creator>
-            <pubDate>Tue, 08 Dec 2026 09:05:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[খুলনায় বিএনপির ১৪ নেতাকর্মী খুন, বিচার হয়নি একটিরও]]></title>
-            <description><![CDATA[খুলনা নগরীর দৌলতপুর কেডিএ কল্পতরু মার্কেটে গত ১৬ মার্চ বেলা সাড়ে ১১টায় প্রবেশ করে কয়েক যুবক। তারা দৌলতপুর থানা ছাত্রদলের সাবেক সাংগঠনিক সম্পাদক রাশিকুল আনাম রাশুকে গুলি করে বীরদর্পে বের হয়ে যায়। হাসপাতালে নেওয়ার পথে রাশু মারা যান। এই মামলায় ৮ জন গ্রেপ্তার হয়েছে। তবে তদন্ত এখনও শেষ হয়নি।]]></description>
-            <link>https://samakal.com/whole-country/article/387177/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A7%A7%E0%A7%AA-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80-%E0%A6%96%E0%A7%81%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A7%9F%E0%A6%A8%E0%A6%BF-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF%E0%A6%B0%E0%A6%93</link>
-            <guid isPermaLink="true">https://samakal.com/whole-country/article/387177/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A7%A7%E0%A7%AA-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80-%E0%A6%96%E0%A7%81%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A7%9F%E0%A6%A8%E0%A6%BF-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF%E0%A6%B0%E0%A6%93</guid>
-            <dc:creator><![CDATA[সারাদেশ]]></dc:creator>
-            <pubDate>Tue, 08 Dec 2026 09:04:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[নতুন শিক্ষাবর্ষের  বই বিতরণ ২৪ ডিসেম্বর]]></title>
-            <description><![CDATA[নতুন শিক্ষাবর্ষের বিনামূল্যের পাঠ্যবই আগামী ২৪ ডিসেম্বর বিতরণ করা হবে। ওই দিন রাজধানীর বনানী বিদ্যানিকেতন স্কুলে উপস্থিত থেকে বই বিতরণ কর্মসূচির উদ্বোধন করার কথা রয়েছে প্রধানমন্ত্রী তারেক রহমানের। গতকাল সোমবার শিক্ষা মন্ত্রণালয়ের সম্মেলন কক্ষে আয়োজিত এক মতবিনিময় সভায় এ তথ্য জানান শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন।]]></description>
-            <link>https://samakal.com/bangladesh/article/387176/%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%87-%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%B0%E0%A6%A3-%E0%A7%A8%E0%A7%AA-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0</link>
-            <guid isPermaLink="true">https://samakal.com/bangladesh/article/387176/%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%87-%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%B0%E0%A6%A3-%E0%A7%A8%E0%A7%AA-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0</guid>
-            <dc:creator><![CDATA[বাংলাদেশ]]></dc:creator>
-            <pubDate>Tue, 08 Dec 2026 08:59:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
